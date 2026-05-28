@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+#deleteButton {
+    background-color: rgb(190, 190, 223);
+    height: 50px;
+    width: 50px;
+    border: 1px solid black;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#logoBaner, #logoBanerSecond {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    background: url("image.jpg");
+    position: relative;
+}
+#logoBaner {
+    height: 270px;
+}
+
+#logoBanerSecond {
+    height: 100px;
+}
+
+.createLogin {
+    background-color: #000;
+    height: 70px;
+    width: 800px;
+    min-width: 200px;
+    text-align: center;
+    margin-top: 200px;
+    color: #ddd;
+    cursor: pointer;
+}
+
+.createLogin p {
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+#login {
+    color: #000;
+    background-color: #ddd;
+}
+
+#userPanel {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    padding: 3px;
+    color: white;
+    background-color: rgba(0,0,0,0.6);
+}
+
+#userPanel a {
+    color: red;
+    margin-left: 10px;
+    text-decoration: none;
+}
+#zalogujTest {
+    width: 100%;
+    height: 100%;
+}
+#zalogujTest p {
+    color: red;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px; 
+}
+
+input {
+    height: 25px;
+    width: 300px;
+    margin: 5px;
+}
+
+#LoginInput {
+    width: 100px;
+    background-color: #00f;
+    color: #fff;
+}
+
+#createAccount {
+    width: 308px;
+    background-color: #00f;
+    color: #fff;
+}
+
+#circleLogo {
+    background-color: #000;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+#contentCreate, #contentLogin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+a {
+    margin-left: 85px;
+}
+
+#footer {
+    background-color: #000;
+    color: #fff;
+    text-align: right;
+    padding: 20px;
+    width: 100%;
+    margin-top: auto; 
+}
+
+#mainView, #container {
+    overflow: hidden; 
+}
+
+#overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    transition: 0.3s;
+}
+
+.messageBox {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.tempBox {
+    display: flex;
+    flex-direction: column;   
+    align-items: center;      
+    justify-content: center;
+    border: 1px solid black;
+    width: 950px;             
+    height: 440px !important;
+    margin: 15px auto;
+    padding: 15px;
+    position: relative;     
+}
+
+.chart-title-top {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    margin-bottom: 15px;      
+    width: 100%;
+}
+
+.tempBox img {
+    margin: 0 auto;         
+    display: block;
+}
+
+.chart-actions {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: row;    
+    gap: 10px;              
+}
+
+.editButton, .deleteButton {
+    height: 50px;
+    width: 80px;
+    border: 1px solid black;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.editButton {
+    background-color: rgb(190, 190, 223);
+}
+
+.deleteButton {
+    background-color: #00f !important;
+    color: white;
+}
+
+#firstContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#addingChart {
+    text-align: center;
+    width: 80px;
+    background-color: #888;
+}
+.tempBox img {
+    margin-right: auto; 
+    margin-left: 10px;
+}
+
+#editChartImageContainer {
+    position: relative;
+    display: inline-block;
+    margin: 20px auto 0 auto; 
+    text-align: left;         
+}
+
+#editChartImageContainer img {
+    display: block;
+    margin: 0;
+}
+
+.clickable-dot {
+    position: absolute;
+    width: 16px;              
+    height: 16px;
+    background: rgba(255, 0, 0, 0); 
+    border-radius: 50%;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+
+#pointModal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #76eec6; 
+    border: 2px solid #555;
+    padding: 15px;
+    z-index: 1000;
+    width: 220px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+}
+
+#pointModal input[type="number"] {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#pointModal button {
+    width: 100%;
+    margin: 4px 0;
+    padding: 8px;
+    cursor: pointer;
+    border: 1px solid #999;
+    background: #f0f0f0;
+    font-weight: bold;
+    border-radius: 3px;
+}
